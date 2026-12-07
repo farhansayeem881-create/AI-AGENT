@@ -1,0 +1,17 @@
+[server]
+enableStaticServing = true
+
+[theme]
+base = "dark"
+baseRadius = "large"
+primaryColor = "#8b7cf6"
+backgroundColor = "#101113"
+secondaryBackgroundColor = "#1a1b1e"
+textColor = "#e8e8ea"
+linkColor = "#b7a5ff"
+
+[theme.sidebar]
+backgroundColor = "#0c0d0f"
+secondaryBackgroundColor = "#151619"
+textColor = "#e8e8ea"
+borderColor = "#292b30"
